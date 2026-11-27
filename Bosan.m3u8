@@ -1,0 +1,605 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="3SAT" tvg-logo="" group-title="Austria",3SAT
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/f5a1a3a601419d26f00b02c0144848fd/4/4.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Servus TV" tvg-logo="" group-title="Austria",Servus TV
+https://strm.hdtvizlecanli.com/live/servus.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ORF 1" tvg-logo="" group-title="Austria",ORF 1
+https://strm.hdtvizlecanli.com/live/orf1.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ORF 2 " tvg-logo="" group-title="Austria",ORF 2 
+https://s6.hopslan.com/orf2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ORF 3" tvg-logo="" group-title="Austria",ORF 3
+https://s6.hopslan.com/orf3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ART Aflam 1" tvg-logo="" group-title="Egypt",ART Aflam 1
+https://games1.elahmad.xyz/tv771_www.elahmad.com_art_aflam1/tracks-v1a1/mono.m3u8?token=acdb852a7e55b44665dc1938155f8bdcf4dd2f82-7823c70a367d3e370fe35067bbb6f197-1766745591-1766734791
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ART Aflam 2" tvg-logo="" group-title="Egypt",ART Aflam 2
+https://games1.elahmad.xyz/tv771_www.elahmad.com_art_aflam2/tracks-v1a1/mono.m3u8?token=1ab1d7991d54ba7703889e72ac15b3ea50557235-2cc6fb5c2157090314976c705371f879-1766745823-1766735023
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ART Cinema" tvg-logo="" group-title="Egypt",ART Cinema
+https://games1.elahmad.xyz/tv771_www.elahmad.com_art_cinema/tracks-v1a1/mono.m3u8?token=4d797dacfd2d35db010304a15bfe55556171a43e-0c080a218ef03ddd199dfbdb0ada6502-1766745851-1766735051
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ART Hekayat" tvg-logo="" group-title="Egypt",ART Hekayat
+https://games1.elahmad.xyz/tv771_www.elahmad.com_art_hekayat1/tracks-v1a1/mono.m3u8?token=1473794548cbc70b19d58e31cd8b4eaf7a379a8a-1b2a21537c8ac27c4bee0a9fde07490c-1766745880-1766735080
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ART Hekayat 2" tvg-logo="" group-title="Egypt",ART Hekayat 2
+https://games1.elahmad.xyz/tv771_www.elahmad.com_art_hekayat2/tracks-v1a1/mono.m3u8?token=5a52c21f4167a44f812799566759e7a37ef75f7f-76db8ef71c68c91ab1a299224b5dc1fd-1766745920-1766735120
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Rotana Aflam+" tvg-logo="" group-title="Egypt",Rotana Aflam+
+https://cdn1.iptvcdn.tv/mcnc/ROTANA_AFLAMPLUS/chunks.m3u8?nimblesessionid=510354065&token=demo
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Rotana Cinema" tvg-logo="" group-title="Egypt",Rotana Cinema
+https://tgn.bozztv.com/gin-36bay3/ga-rotanacinema-egypt/tracks-v1a1/mono.ts.m3u8?nimblesessionid=1365069787&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjYvMjAyNSA3OjU3OjMwIEFNJmhhc2hfdmFsdWU9N2J2WWFwa1M1MTdhVlExQlhsZHA0UT09JnZhbGlkbWludXRlcz0xNDQwJnN0cm1fbGVuPTMy
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Rotana Comedy" tvg-logo="" group-title="Egypt",Rotana Comedy
+https://tgn.bozztv.com/gin-36bay3/ga-rotanacomedy/tracks-v1a1/mono.ts.m3u8?nimblesessionid=1365073074&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjYvMjAyNSA3OjU5OjU4IEFNJmhhc2hfdmFsdWU9TkNaY1pLa0grZkZpZEx2VFlYVDlaZz09JnZhbGlkbWludXRlcz0xNDQwJnN0cm1fbGVuPTI2
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Rotana Drama" tvg-logo="" group-title="Egypt",Rotana Drama
+https://tgn.bozztv.com/gin-36bay3/ga-rotanadrama/tracks-v1a1/mono.ts.m3u8?nimblesessionid=1365073589&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjYvMjAyNSA4OjAwOjE2IEFNJmhhc2hfdmFsdWU9eVNjTjg0WjFjakI0SVZTTVczSzRzQT09JnZhbGlkbWludXRlcz0xNDQwJnN0cm1fbGVuPTI1
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Rotana Kids" tvg-logo="" group-title="Egypt",Rotana Kids
+https://cdn1.iptvcdn.tv/mcnc/ROTANA_KIDS/chunks.m3u8?token=demo
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Ahly TV" tvg-logo="" group-title="Egypt",Al Ahly TV
+https://games1.elahmad.xyz/tv771_www.elahmad.com_alahly_tv/tracks-v1a1/mono.m3u8?token=0322b5d66edceb740a217b503de6244f0e96927d-ddcb3c4459d27a2d0139e30392ae6c7f-1766746567-1766735767
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Hayat Drama" tvg-logo="" group-title="Egypt",Al Hayat Drama
+https://fastly.live.brightcove.com/1843521635140662966/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NDM1MjE2MzUxNDA2NjI5NjYifQ.3f6Ek99wdZf_GSaWnd7hHgbJOSa2zbyqt2cUoxyTHzk/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Hayat TV" tvg-logo="" group-title="Egypt",Al Hayat TV
+https://games2.elahmad.xyz/tv771_www.elahmad.com_alhayat_eg/tracks-v1a1/mono.m3u8?token=31fda12a3f9f97f6f99577b10d4da7f3e6c8c5c2-5b630a77f2c3478a1ae29f4848a7666f-1766746629-1766735829
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Masriyah 1" tvg-logo="" group-title="Egypt",Al Masriyah 1
+https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY2NjI5OTk5Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9hbG1hc3JpeWFoL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjExYjE2ZDIwNWZmYTlkYjEiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjE4Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI0MSIsInNvdXJjZXMiOlsxMDBdfQ==.mibUHLizAu4VyenAqskBFz1n2j1WnV6OowLeCvm2Ced7_w9cH2mcE8n1Lr3kRli0_QQmEvucW5awjMhHYj6p0Q==/live/eds/almasriyah/browser-HLS8/almasriyah.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Masriyah 2" tvg-logo="" group-title="Egypt",Al Masriyah 2
+https://games1.elahmad.xyz/tv771_www.elahmad.com_al_thaniya_eg/tracks-v1a1/mono.m3u8?token=efd0e4c101846ff5d075c1314daf7cea766120cc-4be8d8553296d4e8661e3d1de0fb2381-1766746682-1766735882
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Nahar Drama" tvg-logo="" group-title="Egypt",Al Nahar Drama
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nahar_drama/tracks-v1a1/mono.m3u8?token=0442ab45763a539bef2eeabb631f4e989fc22252-421596d793741f52108a023ff5c11823-1766746719-1766735919
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Nahar TV" tvg-logo="" group-title="Egypt",Al Nahar TV
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nahar_tv/tracks-v1a1/mono.m3u8?token=20a4ad9b8d14dd76ce57f2534232d882c1140366-e40ffd092b82e7a9216e03d3fb8d5412-1766746734-1766735934
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Shams" tvg-logo="" group-title="Egypt",Al Shams
+https://games2.elahmad.xyz/tv771_www.elahmad.com_alshamstv/tracks-v1a1/mono.m3u8?token=5aec20d56dac72d000454ad126aa9496e395bf69-33555894eed101cf03b772b1df1c31e6-1766746758-1766735958
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Al Wathaeqya" tvg-logo="" group-title="Egypt",Al Wathaeqya
+https://games1.elahmad.xyz/tv771_www.elahmad.com_alwathaeqya/tracks-v1a1/mono.m3u8?token=e19bd092d2c66deb185a24c0adc069132e46e2ea-af1357834e150115d38371e78843a1c0-1766746777-1766735977
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Alghad Alarab" tvg-logo="" group-title="Egypt",Alghad Alarab
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Alhadath Alyoum" tvg-logo="" group-title="Egypt",Alhadath Alyoum
+https://games1.elahmad.xyz/tv771_www.elahmad.com_alhadath_alyoum/tracks-v1a1/mono.m3u8?token=e5a0687f198ffc31bd1f48221ab7b5f15ce81d9f-b5fa84ff6e0d762860a9f8414db96598-1766746828-1766736028
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="AlKahera WalNas" tvg-logo="" group-title="Egypt",AlKahera WalNas
+https://games2.elahmad.xyz/tv771_www.elahmad.com_alkaherawalnas1/tracks-v1a1/mono.m3u8?token=c466a0dc6d28e300e01001827fafbe4f422d7cb2-726f4dd3763fe7384cd7d38f415334d9-1766746864-1766736064
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="AlKahera WalNas 2" tvg-logo="" group-title="Egypt",AlKahera WalNas 2
+https://games2.elahmad.xyz/tv771_www.elahmad.com_alkaherawalnas2/tracks-v1a1/mono.m3u8?token=b862eab9b8b98f02e4fecba7c7e75f92c0880a2a-b96928c32884d5d4d43eb6d6379607c6-1766746895-1766736095
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Alshoub TV" tvg-logo="" group-title="Egypt",Alshoub TV
+https://play.tactivemedia.com/memfs/c5919b97-5329-4b84-91b2-613c6ed9953e.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Azhari TV" tvg-logo="" group-title="Egypt",Azhari TV
+https://games2.elahmad.xyz/tv771_www.elahmad.com_azharitv/tracks-v1a1/mono.m3u8?token=2ad28c997b269eaef586482bafb42c78c25d1226-b7ed305488ac1ea02a827133b54a9857-1766746935-1766736135
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="CBC Drama" tvg-logo="" group-title="Egypt",CBC Drama
+https://tgn.bozztv.com/gin-36bay4/ga-cbcdramatv/tracks-v1a1/mono.ts.m3u8?nimblesessionid=1365083686&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjYvMjAyNSA4OjA3OjQyIEFNJmhhc2hfdmFsdWU9KzZ1QmYvWU92ZUpQdlp0dlpPa1VZdz09JnZhbGlkbWludXRlcz0xNDQwJnN0cm1fbGVuPTI0
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="CBC Egypt" tvg-logo="" group-title="Egypt",CBC Egypt
+https://games2.elahmad.xyz/tv771_www.elahmad.com_cbc_tv/tracks-v1a1/mono.m3u8?token=796b29857b22d3f6c64066656a0efd3465e963d7-0bf37fbdf0270e8bff9f76992382a977-1766746985-1766736185
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="CBC Sofra" tvg-logo="" group-title="Egypt",CBC Sofra
+https://games2.elahmad.xyz/tv771_www.elahmad.com_cbc_sofra/tracks-v1a1/mono.m3u8?token=c0330afe7408c6e8546051b33a29b155b5270c46-2a8894cd83cfe3f460a9dca5a30fba3b-1766747004-1766736204
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Cima TV" tvg-logo="" group-title="Egypt",Cima TV
+https://games2.elahmad.xyz/tv771_www.elahmad.com_cima/tracks-v1a1/mono.m3u8?token=ed26feb54805a29ab4beb97218e1d6aff5981075-3d0053106a1102ac51f9057a81375f58-1766747029-1766736229
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DMC Drama" tvg-logo="" group-title="Egypt",DMC Drama
+https://games1.elahmad.xyz/tv771_www.elahmad.com_dmc_drama/tracks-v1a1/mono.m3u8?token=4220a0fe4a8d41e3e1700d4f1ddc2a044216e5d4-6ddf954fa836e7ad3546594a02a97ed5-1766747055-1766736255
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DMC Live" tvg-logo="" group-title="Egypt",DMC Live
+https://games1.elahmad.xyz/tv771_www.elahmad.com_dmc/tracks-v1a1/mono.m3u8?token=15668a963cb2a5e6a027d0d724d8b91f0895b84d-ec74629a127b1f22512550efaf23cc41-1766747078-1766736278
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Egyptian TV" tvg-logo="" group-title="Egypt",Egyptian TV
+https://games1.elahmad.xyz/tv771_www.elahmad.com_egyptian_tv/tracks-v1a1/mono.m3u8?token=036bbe654a6d2d89b9b9852e5d6458ef5b322eda-9f3c8691fc17804c441007cf631f2524-1766747117-1766736317
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="El Mehwar TV" tvg-logo="" group-title="Egypt",El Mehwar TV
+https://games1.elahmad.xyz/tv771_www.elahmad.com_elmehwar/tracks-v1a1/mono.m3u8?token=0c550208842ccdeae72b03760ccff10bb575858d-3b0db7f699520ae9d2dd3b13b2264237-1766747152-1766736352
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="El Sharq TV" tvg-logo="" group-title="Egypt",El Sharq TV
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Elnas TV" tvg-logo="" group-title="Egypt",Elnas TV
+https://games2.elahmad.xyz/tv771_www.elahmad.com_elnastv/tracks-v1a1/mono.m3u8?token=907295480d730dcc164bff0d0c773237888480c4-755c8d4b5554b06aab82baceba468b88-1766747176-1766736376
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Ertu 1" tvg-logo="" group-title="Egypt",Ertu 1
+https://games1.elahmad.xyz/tv771_www.elahmad.com_channel1_eg/tracks-v1a1/mono.m3u8?token=ae868e77d01bcce9432c1945d5603637be96d1f0-7edd02cd053f9b78268f0e64dc54cca5-1766747194-1766736394
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Extra News" tvg-logo="" group-title="Egypt",Extra News
+https://games2.elahmad.xyz/tv771_www.elahmad.com_cbc_news/tracks-v1a1/mono.m3u8?token=c54ce88a22cc473fdab49c6e6724e97c6673e50d-fef6cf92e5d4493b26c2963680ce2670-1766747228-1766736428
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Maspero Zaman" tvg-logo="" group-title="Egypt",Maspero Zaman
+https://games2.elahmad.xyz/tv771_www.elahmad.com_MasperoZaman/tracks-v1a1/mono.m3u8?token=43b370f68de182ed2aa1cbd9f914ae82dd7b8b4e-cad536515e2689c28206894537131ab9-1766747249-1766736449
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC 3" tvg-logo="" group-title="Egypt",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC 4" tvg-logo="" group-title="Egypt",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC 5" tvg-logo="" group-title="Egypt",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC Bollywood" tvg-logo="" group-title="Egypt",MBC Bollywood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC Drama" tvg-logo="" group-title="Egypt",MBC Drama
+https://mbc1-enc.edgenextcdn.net/out/v1/b0b3a0e6750d4408bb86d703d5feffd1/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC Drama+" tvg-logo="" group-title="Egypt",MBC Drama+
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC Masr" tvg-logo="" group-title="Egypt",MBC Masr
+https://shls-masr-ak.akamaized.net/out/v1/d5036cabf11e45bf9d0db410ca135c18/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC Masr 2" tvg-logo="" group-title="Egypt",MBC Masr 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="MBC Masr Drama" tvg-logo="" group-title="Egypt",MBC Masr Drama
+https://shls-live-enc.edgenextcdn.net/out/v1/08eca926a78a41339b8010c882410307/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Mekameleen" tvg-logo="" group-title="Egypt",Mekameleen
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8?user=sgls540839&session=ebfcbea02049a578fa06d663e18dbca3819e305f90283c5a9b7845826ac25b45517e7c8f391d493b384e97fef14771cc
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Mix Bel Araby" tvg-logo="" group-title="Egypt",Mix Bel Araby
+https://games1.elahmad.xyz/tv771_www.elahmad.com_mixbelaraby/tracks-v1a1/mono.m3u8?token=c5cc984cd6867fe91cebfd80f3ca20e827a2ed9f-efbbc85d6314bc668b8cbaa60c62bff7-1766747269-1766736469
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Mix One" tvg-logo="" group-title="Egypt",Mix One
+https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Mix TV" tvg-logo="" group-title="Egypt",Mix TV
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile Cinema" tvg-logo="" group-title="Egypt",Nile Cinema
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nile_cinema/tracks-v1a1/mono.m3u8?token=90437dd644bef41f4171f81ee51407b0b382f7c7-aeca4963916db6da6bdacc7bcb9e8b1a-1766747286-1766736486
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile Culture" tvg-logo="" group-title="Egypt",Nile Culture
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nile_culture/tracks-v1a1/mono.m3u8?token=ea64dff6a73bf814e2e63e3635d678e4e616f309-574938c24e4b098c5c496c20b7ccbd31-1766747330-1766736530
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile Drama" tvg-logo="" group-title="Egypt",Nile Drama
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nile_drama/tracks-v1a1/mono.m3u8?token=18b56f1fd5105a122d2d4dd1e437f5d4bc339816-c1ca7825c01b2706e2085a95c2edca26-1766747361-1766736561
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile Life" tvg-logo="" group-title="Egypt",Nile Life
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nile_life/tracks-v1a1/mono.m3u8?token=00b58250a46d171c84898395994a754cf1778df9-18fa88f2dfc46208383d5c413c9c1f7d-1766747402-1766736602
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile News" tvg-logo="" group-title="Egypt",Nile News
+https://games1.elahmad.xyz/tv771_www.elahmad.com_nile_news/tracks-v1a1/mono.m3u8?token=3058e5158190c32821d94de2aed4159aa76d4c03-3986304864203980e8b4bd472cd250dc-1766747429-1766736629
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile Sport" tvg-logo="" group-title="Egypt",Nile Sport
+https://games2.elahmad.xyz/tv771_www.elahmad.com_nile_sport/tracks-v1a1/mono.m3u8?token=57ecd0ac1412dd038542977bdbd7ffd35048c487-db4d8ce7ddb46799434186c72fbad9f4-1766747469-1766736669
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile TV" tvg-logo="" group-title="Egypt",Nile TV
+https://games1.elahmad.xyz/tv771_www.elahmad.com_nile_tv/tracks-v1a1/mono.m3u8?token=4d5fd31746d4a451fa38a17508abdc6b69244cbc-e7f649ccee2494831f4816e9b0967dcb-1766747489-1766736689
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ON Drama" tvg-logo="" group-title="Egypt",ON Drama
+https://games1.elahmad.xyz/tv771_www.elahmad.com_on_drama/tracks-v1a1/mono.m3u8?token=e19a12e65a6e9bdbd6ea85b69a5d10bc432a5679-2285e9fb4227464bd097aad2c63c1614-1766747528-1766736728
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ON Live" tvg-logo="" group-title="Egypt",ON Live
+https://games1.elahmad.xyz/tv771_www.elahmad.com_ontv/tracks-v1a1/mono.m3u8?token=d3e90bc7ffed42cc87493b7cedef875ed3ca7b1b-5d6944f7dbb48f6bd22e0ddac8045793-1766747548-1766736748
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ON Sport" tvg-logo="" group-title="Egypt",ON Sport
+https://games1.elahmad.xyz/tv771_www.elahmad.com_on_sport/tracks-v1a1/mono.m3u8?token=0327aa159e2b14401e3d2bb05f1450e52e350c6c-ce0a715427f9dca30d06e37db017fd47-1766747570-1766736770
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ON Sport 1" tvg-logo="" group-title="Egypt",ON Sport 1
+https://games1.elahmad.xyz/tv771_www.elahmad.com_on_sport/tracks-v1a1/mono.m3u8?token=ff8248bc3711d78438e25683fbbc8d9161e80103-7c1b8e58fa504b490bad33b0d80f877b-1766747585-1766736785
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="ON Sport 2" tvg-logo="" group-title="Egypt",ON Sport 2
+https://games1.elahmad.xyz/tv771_www.elahmad.com_on_sport2/tracks-v1a1/mono.m3u8?token=3186595ba7266de8fd5b83de205e1225135a036c-8023c358247b16b0e98df48d46fcb14f-1766747596-1766736796
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Panorama Drama" tvg-logo="" group-title="Egypt",Panorama Drama
+https://tgn.bozztv.com/gin-36bay3/ga-pnc-drama/tracks-v1a1/mono.ts.m3u8?nimblesessionid=1365097832&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjYvMjAyNSA4OjE4OjM4IEFNJmhhc2hfdmFsdWU9NUI0blg1cnVxTVRhSTJQV3JZYm9xQT09JnZhbGlkbWludXRlcz0xNDQwJnN0cm1fbGVuPTIz
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Panorama Drama 2" tvg-logo="" group-title="Egypt",Panorama Drama 2
+https://games1.elahmad.xyz/tv771_www.elahmad.com_panorama_drama2/tracks-v1a1/mono.m3u8?token=3b136e5627ce6bf0ce1be71d07168612bb6c7087-e1628d77e138f399069a8983fbe3c1d9-1766747634-1766736834
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Panorama Film" tvg-logo="" group-title="Egypt",Panorama Film
+https://games1.elahmad.xyz/tv771_www.elahmad.com_panorama_film/tracks-v1a1/mono.m3u8?token=368079bc4ad176dec5cbd5e55238426ccabf5af4-ced83d794235c2a7817c6c6d0562926b-1766747647-1766736847
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Panorama Food" tvg-logo="" group-title="Egypt",Panorama Food
+https://games1.elahmad.xyz/tv771_www.elahmad.com_panorama_food/tracks-v1a1/mono.m3u8?token=64225b956fd19f35e99b6c6dc75635b48a1bc684-44425d533a2b546a39b492a3d686e268-1766747659-1766736859
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sada El Balad" tvg-logo="" group-title="Egypt",Sada El Balad
+https://games2.elahmad.xyz/tv771_www.elahmad.com_elbaladtv/tracks-v1a1/mono.m3u8?token=7b16e10e06c37041deb0e27089633af8b8010b08-5512e412867b116e514c934fe63e3164-1766747678-1766736878
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sada El Balad 2" tvg-logo="" group-title="Egypt",Sada El Balad 2
+https://games2.elahmad.xyz/tv771_www.elahmad.com_elbalad_2/tracks-v1a1/mono.m3u8?token=bcfd140222cee2101f65ca622b7ab9925e6aa964-3f2eccf8a35eaee77a7e7b785f1c2348-1766747691-1766736891
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sada El Balad Drama" tvg-logo="" group-title="Egypt",Sada El Balad Drama
+https://games2.elahmad.xyz/tv771_www.elahmad.com_elbalad_drama/tracks-v1a1/mono.m3u8?token=8fc0c1ff2f4b2e8adc712ae28a32c3fe199a968a-f6250b9ffd7838102b11e547a7e19880-1766747709-1766736909
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Safa TV" tvg-logo="" group-title="Egypt",Safa TV
+https://games1.elahmad.xyz/tv771_www.elahmad.com_safatv/tracks-v1a1/mono.m3u8?token=f8321684a77997230354aebcfd66a9e647527e3a-5ec047ed9e5b74c005538632c334712c-1766747743-1766736943
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="TEN TV" tvg-logo="" group-title="Egypt",TEN TV
+https://games1.elahmad.xyz/tv771_www.elahmad.com_tentv/tracks-v1a1/mono.m3u8?token=828abd002cb0292cdffd6be371c74d1c987235df-d6d7d30e992bc8b0c25271b0028460b0-1766747765-1766736965
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Watan TV" tvg-logo="" group-title="Egypt",Watan TV
+https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8?v=20014bb8014b3282b4cfa4f80da2779a
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Zamalek Sports" tvg-logo="" group-title="Egypt",Zamalek Sports
+https://games2.elahmad.xyz/tv771_www.elahmad.com_zamalek/tracks-v1a1/mono.m3u8?token=ff895e8d11d684dc8678ad240c37c87ae6ce5f74-efbbfddcbdaf13645dbda530b6817910-1766747780-1766736980
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 1" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 1
+http://egysatv.com:2095/abeersaad/59211485/147776
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 1" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 1
+http://egysatv.com:2095/abeersaad/59211485/147646
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 2" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 2
+http://egysatv.com:2095/abeersaad/59211485/147775
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 2" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 2
+http://egysatv.com:2095/abeersaad/59211485/147645
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 3" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 3
+http://egysatv.com:2095/abeersaad/59211485/147774
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 3" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 3
+http://egysatv.com:2095/abeersaad/59211485/147644
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 4" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 4
+http://egysatv.com:2095/abeersaad/59211485/147773
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 4" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 4
+http://egysatv.com:2095/abeersaad/59211485/147643
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 5" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 5
+http://egysatv.com:2095/abeersaad/59211485/147772
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 5" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 5
+http://egysatv.com:2095/abeersaad/59211485/147642
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 6" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 6
+http://egysatv.com:2095/abeersaad/59211485/147771
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 6" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 6
+http://egysatv.com:2095/abeersaad/59211485/147641
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 7" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 7
+http://egysatv.com:2095/abeersaad/59211485/147770
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 7" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 7
+http://egysatv.com:2095/abeersaad/59211485/147640
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 8" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 8
+http://egysatv.com:2095/abeersaad/59211485/147769
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 8" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 8
+http://egysatv.com:2095/abeersaad/59211485/147639
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport HD 9" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport HD 9
+http://egysatv.com:2095/abeersaad/59211485/147768
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport SD 9" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein_Sport SD 9
+http://egysatv.com:2095/abeersaad/59211485/147638
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport" tvg-logo="http://tv.asc.vg/global.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein Sport
+http://egysatv.com:2095/abeersaad/59211485/170850
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Global HD" tvg-logo="http://tv.asc.vg/global.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein Global HD
+http://egysatv.com:2095/abeersaad/59211485/147780
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein News" tvg-logo="http://tv.asc.vg/news.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein News
+http://egysatv.com:2095/abeersaad/59211485/170849
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport News HD" tvg-logo="http://tv.asc.vg/news.bein.png" group-title="BeIN Sport ⚽ Source 1",Bein Sport News HD
+http://egysatv.com:2095/abeersaad/59211485/147779
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 1" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 1
+http://egysatv.com:2095/abeersaad/59211485/147796
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 1" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 1
+http://egysatv.com:2095/abeersaad/59211485/147677
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 2" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 2
+http://egysatv.com:2095/abeersaad/59211485/147795
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 2" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 2
+http://egysatv.com:2095/abeersaad/59211485/147676
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 3" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 3
+http://egysatv.com:2095/abeersaad/59211485/147794
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 3" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 3
+http://egysatv.com:2095/abeersaad/59211485/147675
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 4" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 4
+http://egysatv.com:2095/abeersaad/59211485/147793
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 4" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 4
+http://egysatv.com:2095/abeersaad/59211485/147674
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 5" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 5
+http://egysatv.com:2095/abeersaad/59211485/147792
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 5" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 5
+http://egysatv.com:2095/abeersaad/59211485/147673
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 6" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 6
+http://egysatv.com:2095/abeersaad/59211485/147791
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 6" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 6
+http://egysatv.com:2095/abeersaad/59211485/147672
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 7" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 7
+http://egysatv.com:2095/abeersaad/59211485/147790
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 7" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 7
+http://egysatv.com:2095/abeersaad/59211485/147671
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 8" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 8
+http://egysatv.com:2095/abeersaad/59211485/147789
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 8" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 8
+http://egysatv.com:2095/abeersaad/59211485/147670
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport HD 9" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport HD 9
+http://egysatv.com:2095/abeersaad/59211485/147788
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport SD 9" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport SD 9
+http://egysatv.com:2095/abeersaad/59211485/147669
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport NBA HD" tvg-logo="http://tv.asc.vg/nba.bein.png" group-title="BeIN Sport ⚽ Source 2",Bein Sport NBA HD
+http://egysatv.com:2095/abeersaad/59211485/147778
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 1 (FR) HD" tvg-logo="http://tv.asc.vg/french1.bein.png" group-title="BeIN ⚽ EN FR",Bein 1 (FR) HD
+http://egysatv.com:2095/abeersaad/59211485/170091
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 1 (FR) FHD" tvg-logo="http://tv.asc.vg/french1.bein.png" group-title="BeIN ⚽ EN FR",Bein 1 (FR) FHD
+http://egysatv.com:2095/abeersaad/59211485/170090
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 2 (FR) HD" tvg-logo="http://tv.asc.vg/french1.bein.png" group-title="BeIN ⚽ EN FR",Bein 2 (FR) HD
+http://egysatv.com:2095/abeersaad/59211485/170088
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 2 (FR) FHD" tvg-logo="http://tv.asc.vg/french2.bein.png" group-title="BeIN ⚽ EN FR",Bein 2 (FR) FHD
+http://egysatv.com:2095/abeersaad/59211485/170087
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 2 (EN) HD" tvg-logo="http://tv.asc.vg/english2.bein.png" group-title="BeIN ⚽ EN FR",Bein 2 (EN) HD
+http://egysatv.com:2095/abeersaad/59211485/170856
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 2 (EN) FHD" tvg-logo="http://tv.asc.vg/english2.bein.png" group-title="BeIN ⚽ EN FR",Bein 2 (EN) FHD
+http://egysatv.com:2095/abeersaad/59211485/170855
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 1 (EN) HD" tvg-logo="http://tv.asc.vg/english1.bein.png" group-title="BeIN ⚽ EN FR",Bein 1 (EN) HD
+http://egysatv.com:2095/abeersaad/59211485/170853
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein 1 (EN) FHD" tvg-logo="http://tv.asc.vg/english1.bein.png" group-title="BeIN ⚽ EN FR",Bein 1 (EN) FHD
+http://egysatv.com:2095/abeersaad/59211485/170852
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 1" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 1
+http://egysatv.com:2095/abeersaad/59211485/147810
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 2" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 2
+http://egysatv.com:2095/abeersaad/59211485/147809
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 3" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 3
+http://egysatv.com:2095/abeersaad/59211485/147808
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 4" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 4
+http://egysatv.com:2095/abeersaad/59211485/147807
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 5" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 5
+http://egysatv.com:2095/abeersaad/59211485/147806
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 6" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 6
+http://egysatv.com:2095/abeersaad/59211485/147805
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 7" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 7
+http://egysatv.com:2095/abeersaad/59211485/147804
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 8" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 8
+http://egysatv.com:2095/abeersaad/59211485/147803
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HEVC: Bein.Sport 9" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sports ⚽ HEVC",HEVC: Bein.Sport 9
+http://egysatv.com:2095/abeersaad/59211485/147802
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 1  (UHD)" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 1  (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147861
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 2  (UHD)" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 2  (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147860
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 3 (UHD)" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 3 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147859
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 4 (UHD)" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 4 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147858
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 5 (UHD)" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 5 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147857
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 6 (UHD)" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 6 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147856
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 7 (UHD)" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 7 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147855
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 8 (UHD)" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 8 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147854
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport 9 (UHD)" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN SPORTS ⚽ (UHD)",Bein_Sport 9 (UHD)
+http://egysatv.com:2095/abeersaad/59211485/147853
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  1 (FHD)" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  1 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147877
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  2 (FHD)" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  2 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147876
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  3 (FHD)" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  3 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147875
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  4 (FHD)" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  4 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147874
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  5 (FHD)" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  5 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147873
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  6 (FHD)" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  6 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147872
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  7 (FHD)" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  7 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147871
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  8 (FHD)" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  8 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147870
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport  9 (FHD)" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sports ⚽ (FHD)",Bein Sport  9 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/147869
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="beIN 4k UHD 2160p" tvg-logo="http://tv.asc.vg/4k.bein.png" group-title="BeIN Sports ⚽ 4K (1)",beIN 4k UHD 2160p
+http://egysatv.com:2095/abeersaad/59211485/170104
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="beIN 4k 1080p" tvg-logo="http://tv.asc.vg/4k.bein.png" group-title="BeIN Sports ⚽ 4K (1)",beIN 4k 1080p
+http://egysatv.com:2095/abeersaad/59211485/170105
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 1" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 1
+http://egysatv.com:2095/abeersaad/59211485/147912
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 2" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 2
+http://egysatv.com:2095/abeersaad/59211485/147911
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 3" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 3
+http://egysatv.com:2095/abeersaad/59211485/147910
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 4" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 4
+http://egysatv.com:2095/abeersaad/59211485/147909
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 5" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 5
+http://egysatv.com:2095/abeersaad/59211485/147908
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 6" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 6
+http://egysatv.com:2095/abeersaad/59211485/147907
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 7" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 7
+http://egysatv.com:2095/abeersaad/59211485/147906
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 8" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 8
+http://egysatv.com:2095/abeersaad/59211485/147905
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4K 9" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sports ⚽ 4K (2)",Bein Sport 4K 9
+http://egysatv.com:2095/abeersaad/59211485/147904
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 1 Low" tvg-logo="http://tv.asc.vg/bein1.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 1 Low
+http://egysatv.com:2095/abeersaad/59211485/147996
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 2 Low" tvg-logo="http://tv.asc.vg/bein2.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 2 Low
+http://egysatv.com:2095/abeersaad/59211485/147995
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 3 Low" tvg-logo="http://tv.asc.vg/bein3.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 3 Low
+http://egysatv.com:2095/abeersaad/59211485/147994
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 4 Low" tvg-logo="http://tv.asc.vg/bein4.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 4 Low
+http://egysatv.com:2095/abeersaad/59211485/147993
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 5 Low" tvg-logo="http://tv.asc.vg/bein5.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 5 Low
+http://egysatv.com:2095/abeersaad/59211485/147992
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 6 Low" tvg-logo="http://tv.asc.vg/bein6.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 6 Low
+http://egysatv.com:2095/abeersaad/59211485/147991
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 7 Low" tvg-logo="http://tv.asc.vg/bein7.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 7 Low
+http://egysatv.com:2095/abeersaad/59211485/147990
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 8 Low" tvg-logo="http://tv.asc.vg/bein8.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 8 Low
+http://egysatv.com:2095/abeersaad/59211485/147989
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport 9 Low" tvg-logo="http://tv.asc.vg/bein9.bein.png" group-title="BeIN Sports ⚽ Low",Bein Sport 9 Low
+http://egysatv.com:2095/abeersaad/59211485/147988
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 1  HD" tvg-logo="http://tv.asc.vg/xtra1.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 1  HD
+http://egysatv.com:2095/abeersaad/59211485/147980
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 1  SD" tvg-logo="http://tv.asc.vg/xtra1.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 1  SD
+http://egysatv.com:2095/abeersaad/59211485/147978
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 1  4K" tvg-logo="http://tv.asc.vg/xtra1.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 1  4K
+http://egysatv.com:2095/abeersaad/59211485/147976
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 2  HD" tvg-logo="http://tv.asc.vg/xtra2.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 2  HD
+http://egysatv.com:2095/abeersaad/59211485/147979
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 2  SD" tvg-logo="http://tv.asc.vg/xtra2.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 2  SD
+http://egysatv.com:2095/abeersaad/59211485/147977
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 2  4K" tvg-logo="http://tv.asc.vg/xtra2.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 2  4K
+http://egysatv.com:2095/abeersaad/59211485/147975
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 3 HD" tvg-logo="http://tv.asc.vg/xtra3.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 3 HD
+http://egysatv.com:2095/abeersaad/59211485/208483
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 3 SD" tvg-logo="http://tv.asc.vg/xtra3.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 3 SD
+http://egysatv.com:2095/abeersaad/59211485/208482
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_Sport Xtra 3 4K" tvg-logo="http://tv.asc.vg/xtra3.bein.png" group-title="BeIN Xtra ⚽ Source 2",Bein_Sport Xtra 3 4K
+http://egysatv.com:2095/abeersaad/59211485/208484
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC HD" tvg-logo="http://tv.asc.vg/afc.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC HD
+http://egysatv.com:2095/abeersaad/59211485/209437
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC SD" tvg-logo="http://tv.asc.vg/afc.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC SD
+http://egysatv.com:2095/abeersaad/59211485/209436
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 4K" tvg-logo="http://tv.asc.vg/afc.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 4K
+http://egysatv.com:2095/abeersaad/59211485/209435
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 1 HD" tvg-logo="http://tv.asc.vg/afc1.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 1 HD
+http://egysatv.com:2095/abeersaad/59211485/209434
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 1 SD" tvg-logo="http://tv.asc.vg/afc1.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 1 SD
+http://egysatv.com:2095/abeersaad/59211485/209433
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 1 4K" tvg-logo="http://tv.asc.vg/afc1.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 1 4K
+http://egysatv.com:2095/abeersaad/59211485/209432
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 2 HD" tvg-logo="http://tv.asc.vg/afc2.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 2 HD
+http://egysatv.com:2095/abeersaad/59211485/209431
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 2 SD" tvg-logo="http://tv.asc.vg/afc2.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 2 SD
+http://egysatv.com:2095/abeersaad/59211485/209430
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 2 4K" tvg-logo="http://tv.asc.vg/afc2.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 2 4K
+http://egysatv.com:2095/abeersaad/59211485/209429
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 3 HD" tvg-logo="http://tv.asc.vg/afc3.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 3 HD
+http://egysatv.com:2095/abeersaad/59211485/209428
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 3 SD" tvg-logo="http://tv.asc.vg/afc3.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 3 SD
+http://egysatv.com:2095/abeersaad/59211485/209427
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 3 4K" tvg-logo="http://tv.asc.vg/afc3.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 3 4K
+http://egysatv.com:2095/abeersaad/59211485/209426
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 4 HD" tvg-logo="http://tv.asc.vg/afc4.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 4 HD
+http://egysatv.com:2095/abeersaad/59211485/209425
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 4 SD" tvg-logo="http://tv.asc.vg/afc4.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 4 SD
+http://egysatv.com:2095/abeersaad/59211485/209424
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 4 4K" tvg-logo="http://tv.asc.vg/afc4.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 4 4K
+http://egysatv.com:2095/abeersaad/59211485/209423
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 5 HD" tvg-logo="http://tv.asc.vg/afc5.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 5 HD
+http://egysatv.com:2095/abeersaad/59211485/209422
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 5 SD" tvg-logo="http://tv.asc.vg/afc5.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 5 SD
+http://egysatv.com:2095/abeersaad/59211485/209421
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein Sport AFC 5 4K" tvg-logo="http://tv.asc.vg/afc5.bein.png" group-title="BeIN Afc ⚽ Source 2",Bein Sport AFC 5 4K
+http://egysatv.com:2095/abeersaad/59211485/209420
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 1 HD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 1 HD
+http://egysatv.com:2095/abeersaad/59211485/331039
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 1 SD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 1 SD
+http://egysatv.com:2095/abeersaad/59211485/331037
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 1 FHD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 1 FHD
+http://egysatv.com:2095/abeersaad/59211485/331038
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 1 4K" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 1 4K
+http://egysatv.com:2095/abeersaad/59211485/332481
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 2 HD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 2 HD
+http://egysatv.com:2095/abeersaad/59211485/331036
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 2 SD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 2 SD
+http://egysatv.com:2095/abeersaad/59211485/331034
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 2 FHD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 2 FHD
+http://egysatv.com:2095/abeersaad/59211485/331035
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 2 4K" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 2 4K
+http://egysatv.com:2095/abeersaad/59211485/332480
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 3 HD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 3 HD
+http://egysatv.com:2095/abeersaad/59211485/331606
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 3 SD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 3 SD
+http://egysatv.com:2095/abeersaad/59211485/331604
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 3 FHD" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 3 FHD
+http://egysatv.com:2095/abeersaad/59211485/331605
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Thmanayh 3 4K" tvg-logo="http://tv.asc.vg/thmanayh.ksa.png" group-title="Thmanayh 8 ⚽ RSL - الدورى السعودى",Thmanayh 3 4K
+http://egysatv.com:2095/abeersaad/59211485/332479
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="StarzPlay Sports 1 (HD)" tvg-logo="http://tv.asc.vg/starzplay.sports1.sport.png" group-title="Seria A ⚽ Calcio",StarzPlay Sports 1 (HD)
+http://egysatv.com:2095/abeersaad/59211485/151702
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="StarzPlay Sports 1 (SD)" tvg-logo="http://tv.asc.vg/starzplay.sports1.sport.png" group-title="Seria A ⚽ Calcio",StarzPlay Sports 1 (SD)
+http://egysatv.com:2095/abeersaad/59211485/151701
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="StarzPlay Sports 1 (FHD)" tvg-logo="http://tv.asc.vg/starzplay.sports1.sport.png" group-title="Seria A ⚽ Calcio",StarzPlay Sports 1 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/151650
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="StarzPlay Sports 2 (HD)" tvg-logo="http://tv.asc.vg/starzplay.sports2.sport.png" group-title="Seria A ⚽ Calcio",StarzPlay Sports 2 (HD)
+http://egysatv.com:2095/abeersaad/59211485/151699
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="StarzPlay Sports 2 (SD)" tvg-logo="http://tv.asc.vg/starzplay.sports2.sport.png" group-title="Seria A ⚽ Calcio",StarzPlay Sports 2 (SD)
+http://egysatv.com:2095/abeersaad/59211485/151698
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="StarzPlay Sports 2 (FHD)" tvg-logo="http://tv.asc.vg/starzplay.sports2.sport.png" group-title="Seria A ⚽ Calcio",StarzPlay Sports 2 (FHD)
+http://egysatv.com:2095/abeersaad/59211485/151649
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="SSC EXTRA 1 HD ✦" tvg-logo="http://tv.asc.vg/ssc.extra.1.hd.sport.png" group-title="SSC ⚽ Source 3",SSC EXTRA 1 HD ✦
+http://egysatv.com:2095/abeersaad/59211485/169371
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_1_HD" tvg-logo="http://tv.asc.vg/Bein-Kass-1.png" group-title="BeIN ⚽ Al Kass",Bein_kass_1_HD
+http://egysatv.com:2095/abeersaad/59211485/149429
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_2_HD" tvg-logo="http://tv.asc.vg/Bein-Kass-2.png" group-title="BeIN ⚽ Al Kass",Bein_kass_2_HD
+http://egysatv.com:2095/abeersaad/59211485/149428
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_3_HD" tvg-logo="http://tv.asc.vg/Bein-Kass-3.png" group-title="BeIN ⚽ Al Kass",Bein_kass_3_HD
+http://egysatv.com:2095/abeersaad/59211485/149427
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_4_HD" tvg-logo="http://tv.asc.vg/Bein-Kass-4.png" group-title="BeIN ⚽ Al Kass",Bein_kass_4_HD
+http://egysatv.com:2095/abeersaad/59211485/149426
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_1_SD" tvg-logo="http://127.0.0.1/" group-title="BeIN ⚽ Al Kass",Bein_kass_1_SD
+http://egysatv.com:2095/abeersaad/59211485/326385
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_2_SD" tvg-logo="http://127.0.0.1/" group-title="BeIN ⚽ Al Kass",Bein_kass_2_SD
+http://egysatv.com:2095/abeersaad/59211485/326383
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_3_SD" tvg-logo="http://127.0.0.1/" group-title="BeIN ⚽ Al Kass",Bein_kass_3_SD
+http://egysatv.com:2095/abeersaad/59211485/326381
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_4_SD" tvg-logo="http://127.0.0.1/" group-title="BeIN ⚽ Al Kass",Bein_kass_4_SD
+http://egysatv.com:2095/abeersaad/59211485/326378
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_5_HD" tvg-logo="http://127.0.0.1/" group-title="BeIN ⚽ Al Kass",Bein_kass_5_HD
+http://egysatv.com:2095/abeersaad/59211485/326377
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bein_kass_5_SD" tvg-logo="http://127.0.0.1/" group-title="BeIN ⚽ Al Kass",Bein_kass_5_SD
+http://egysatv.com:2095/abeersaad/59211485/326376
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="AD Sport 1 HD" tvg-logo="http://tv.asc.vg/ad.sport.1.sport.png" group-title="AD ⚽ Sport",AD Sport 1 HD
+http://egysatv.com:2095/abeersaad/59211485/197142
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="AD Sport 1 SD" tvg-logo="http://tv.asc.vg/ad.sport.1.sport.png" group-title="AD ⚽ Sport",AD Sport 1 SD
+http://egysatv.com:2095/abeersaad/59211485/157883
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="AD Sport 2 HD" tvg-logo="http://tv.asc.vg/ad.sport.2.sport.png" group-title="AD ⚽ Sport",AD Sport 2 HD
+http://egysatv.com:2095/abeersaad/59211485/149434
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="AD Sport 2" tvg-logo="http://tv.asc.vg/ad.sport.2.sport.png" group-title="AD ⚽ Sport",AD Sport 2
+http://egysatv.com:2095/abeersaad/59211485/157882
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="YAS Sports HD" tvg-logo="http://tv.asc.vg/yas.sport.png" group-title="AD ⚽ Sport",YAS Sports HD
+http://egysatv.com:2095/abeersaad/59211485/149430
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Ontime 1 (Sound 2) FHD" tvg-logo="http://tv.asc.vg/ontime.sport1.sport.png" group-title="EGYPT ⚽ Sports",Ontime 1 (Sound 2) FHD
+http://egysatv.com:2095/abeersaad/59211485/319246
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Ontime 2 (Sound 2) SD" tvg-logo="http://tv.asc.vg/ontime.sport2.sport.png" group-title="EGYPT ⚽ Sports",Ontime 2 (Sound 2) SD
+http://egysatv.com:2095/abeersaad/59211485/319245
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Ontime 2 (Sound 2) HD" tvg-logo="http://tv.asc.vg/ontime.sport2.sport.png" group-title="EGYPT ⚽ Sports",Ontime 2 (Sound 2) HD
+http://egysatv.com:2095/abeersaad/59211485/319244
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Ontime 2 (Sound 2) FHD" tvg-logo="http://tv.asc.vg/ontime.sport2.sport.png" group-title="EGYPT ⚽ Sports",Ontime 2 (Sound 2) FHD
+http://egysatv.com:2095/abeersaad/59211485/319243
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Nile Sport" tvg-logo="http://tv.asc.vg/nile.sport.sport.png" group-title="EGYPT ⚽ Sports",Nile Sport
+http://egysatv.com:2095/abeersaad/59211485/149396
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia SD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia SD
+http://egysatv.com:2095/abeersaad/59211485/149407
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD
+http://egysatv.com:2095/abeersaad/59211485/149406
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia FHD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia FHD
+http://egysatv.com:2095/abeersaad/59211485/597
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD 1 - HD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD 1 - HD
+http://egysatv.com:2095/abeersaad/59211485/317499
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD 1 - SD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD 1 - SD
+http://egysatv.com:2095/abeersaad/59211485/317498
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD 2 - HD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD 2 - HD
+http://egysatv.com:2095/abeersaad/59211485/317497
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD 2 - SD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD 2 - SD
+http://egysatv.com:2095/abeersaad/59211485/317496
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD 3 - HD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD 3 - HD
+http://egysatv.com:2095/abeersaad/59211485/317495
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arryadia HD 3 - SD" tvg-logo="http://tv.asc.vg/arriyadia.png" group-title="Arabic ⚽ Sports",Arryadia HD 3 - SD
+http://egysatv.com:2095/abeersaad/59211485/317494
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DUBAI RACING 1 HD" tvg-logo="http://tv.asc.vg/dubai.racing.sport.png" group-title="Arabic ⚽ Sports",DUBAI RACING 1 HD
+http://egysatv.com:2095/abeersaad/59211485/149425
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Dubai Racing 2" tvg-logo="http://tv.asc.vg/dubai.racing.2.sport.png" group-title="Arabic ⚽ Sports",Dubai Racing 2
+http://egysatv.com:2095/abeersaad/59211485/149424
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Dubai Racing 3" tvg-logo="http://tv.asc.vg/dubai.racing.3.sport.png" group-title="Arabic ⚽ Sports",Dubai Racing 3
+http://egysatv.com:2095/abeersaad/59211485/149423
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Dubai Sports 1" tvg-logo="http://tv.asc.vg/dubai.sports.1.sport.png" group-title="Arabic ⚽ Sports",Dubai Sports 1
+http://egysatv.com:2095/abeersaad/59211485/149422
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DUBAI SPORTS 1 HD" tvg-logo="http://tv.asc.vg/dubai.sports.1.sport.png" group-title="Arabic ⚽ Sports",DUBAI SPORTS 1 HD
+http://egysatv.com:2095/abeersaad/59211485/149421
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Dubai Sports 2" tvg-logo="http://tv.asc.vg/dubai.sports.2.sport.png" group-title="Arabic ⚽ Sports",Dubai Sports 2
+http://egysatv.com:2095/abeersaad/59211485/149420
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DUBAI SPORTS 2 HD" tvg-logo="http://tv.asc.vg/dubai.sports.2.sport.png" group-title="Arabic ⚽ Sports",DUBAI SPORTS 2 HD
+http://egysatv.com:2095/abeersaad/59211485/149419
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Dubai Sports 3" tvg-logo="http://tv.asc.vg/dubai.sports.3.sport.png" group-title="Arabic ⚽ Sports",Dubai Sports 3
+http://egysatv.com:2095/abeersaad/59211485/149418
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="KSA Sport 1" tvg-logo="http://tv.asc.vg/ksa.sports.1.sport.png" group-title="Arabic ⚽ Sports",KSA Sport 1
+http://egysatv.com:2095/abeersaad/59211485/149417
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="KSA SPORTS 1 HD" tvg-logo="http://tv.asc.vg/ksa.sports.1.sport.png" group-title="Arabic ⚽ Sports",KSA SPORTS 1 HD
+http://egysatv.com:2095/abeersaad/59211485/149416
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="KSA Sports 2" tvg-logo="http://tv.asc.vg/ksa.sports.2.sport.png" group-title="Arabic ⚽ Sports",KSA Sports 2
+http://egysatv.com:2095/abeersaad/59211485/149415
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="KSA SPORTS 2 HD" tvg-logo="http://tv.asc.vg/ksa.sports.2.sport.png" group-title="Arabic ⚽ Sports",KSA SPORTS 2 HD
+http://egysatv.com:2095/abeersaad/59211485/149414
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="KSA Sports 3" tvg-logo="http://tv.asc.vg/ksa.sports.3.sport.png" group-title="Arabic ⚽ Sports",KSA Sports 3
+http://egysatv.com:2095/abeersaad/59211485/149413
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="KSA SPORTS 3 HD" tvg-logo="http://tv.asc.vg/ksa.sports.3.sport.png" group-title="Arabic ⚽ Sports",KSA SPORTS 3 HD
+http://egysatv.com:2095/abeersaad/59211485/149412
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bahrain Sport 1 HD" tvg-logo="http://tv.asc.vg/bahrain.sport.1.sport.png" group-title="Arabic ⚽ Sports",Bahrain Sport 1 HD
+http://egysatv.com:2095/abeersaad/59211485/149405
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Bahrain Sport 2 HD" tvg-logo="http://tv.asc.vg/bahrain.sport.2.sport.png" group-title="Arabic ⚽ Sports",Bahrain Sport 2 HD
+http://egysatv.com:2095/abeersaad/59211485/149404
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Iraqia Sport HD" tvg-logo="http://tv.asc.vg/iraqia.sport.sport.png" group-title="Arabic ⚽ Sports",Iraqia Sport HD
+http://egysatv.com:2095/abeersaad/59211485/149403
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Jordan Sport" tvg-logo="http://tv.asc.vg/jordan.sports.sport.png" group-title="Arabic ⚽ Sports",Jordan Sport
+http://egysatv.com:2095/abeersaad/59211485/149402
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Jordan Sport HD" tvg-logo="http://tv.asc.vg/jordan.sports.sport.png" group-title="Arabic ⚽ Sports",Jordan Sport HD
+http://egysatv.com:2095/abeersaad/59211485/149401
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Kuwait Sports" tvg-logo="http://tv.asc.vg/kuwait.sports.sport.png" group-title="Arabic ⚽ Sports",Kuwait Sports
+http://egysatv.com:2095/abeersaad/59211485/149400
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Kuwait Sport Plus" tvg-logo="http://tv.asc.vg/kuwait.sports.plus.sport.png" group-title="Arabic ⚽ Sports",Kuwait Sport Plus
+http://egysatv.com:2095/abeersaad/59211485/149399
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Libya Sport Channel" tvg-logo="http://tv.asc.vg/libya.sport.sport.png" group-title="Arabic ⚽ Sports",Libya Sport Channel
+http://egysatv.com:2095/abeersaad/59211485/149398
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Libya Sport 2 HD" tvg-logo="http://tv.asc.vg/libya.sport.2.sport.png" group-title="Arabic ⚽ Sports",Libya Sport 2 HD
+http://egysatv.com:2095/abeersaad/59211485/149397
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Oman TV Sport HD" tvg-logo="http://tv.asc.vg/oman.sport.sport.png" group-title="Arabic ⚽ Sports",Oman TV Sport HD
+http://egysatv.com:2095/abeersaad/59211485/149395
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Palestine Sport HD" tvg-logo="http://tv.asc.vg/palestine.sports.sports.png" group-title="Arabic ⚽ Sports",Palestine Sport HD
+http://egysatv.com:2095/abeersaad/59211485/149394
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sharjah Sport SD" tvg-logo="http://tv.asc.vg/sharjah.sport.sport.png" group-title="Arabic ⚽ Sports",Sharjah Sport SD
+http://egysatv.com:2095/abeersaad/59211485/149393
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sharjah Sport HD" tvg-logo="http://tv.asc.vg/sharjah.sport.sport.png" group-title="Arabic ⚽ Sports",Sharjah Sport HD
+http://egysatv.com:2095/abeersaad/59211485/149392
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="WWE HD" tvg-logo="http://tv.asc.vg/wwe.sport.png" group-title="Arabic ⚽ Sports",WWE HD
+http://egysatv.com:2095/abeersaad/59211485/149391
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="RealMadrid TV" tvg-logo="http://tv.asc.vg/real.madrid.sport.png" group-title="Arabic ⚽ Sports",RealMadrid TV
+http://egysatv.com:2095/abeersaad/59211485/149390
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arena_Sport 1 HD" tvg-logo="http://tv.asc.vg/arena.sport.1.rs.png" group-title="International ⚽ Sports",Arena_Sport 1 HD
+http://egysatv.com:2095/abeersaad/59211485/171962
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arena_Sport 2 HD" tvg-logo="http://tv.asc.vg/arena.sport.2.rs.png" group-title="International ⚽ Sports",Arena_Sport 2 HD
+http://egysatv.com:2095/abeersaad/59211485/171961
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arena_Sport 3 HD" tvg-logo="http://tv.asc.vg/arena.sport.3.rs.png" group-title="International ⚽ Sports",Arena_Sport 3 HD
+http://egysatv.com:2095/abeersaad/59211485/171960
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arena_Sport 4 HD" tvg-logo="http://tv.asc.vg/arena.sport.4.rs.png" group-title="International ⚽ Sports",Arena_Sport 4 HD
+http://egysatv.com:2095/abeersaad/59211485/171959
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Arena_Sport 6 HD" tvg-logo="http://tv.asc.vg/arena.sport.6.rs.png" group-title="International ⚽ Sports",Arena_Sport 6 HD
+http://egysatv.com:2095/abeersaad/59211485/171957
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 1 HD" tvg-logo="http://tv.asc.vg/eleven.sports.1.pt.png" group-title="International ⚽ Sports",Eleven_Sports 1 HD
+http://egysatv.com:2095/abeersaad/59211485/171953
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 1 FHD" tvg-logo="http://tv.asc.vg/eleven.sports.1.pt.png" group-title="International ⚽ Sports",Eleven_Sports 1 FHD
+http://egysatv.com:2095/abeersaad/59211485/171951
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 2 HD" tvg-logo="http://tv.asc.vg/eleven.sports.2.pt.png" group-title="International ⚽ Sports",Eleven_Sports 2 HD
+http://egysatv.com:2095/abeersaad/59211485/171950
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 2 FHD" tvg-logo="http://tv.asc.vg/eleven.sports.2.pt.png" group-title="International ⚽ Sports",Eleven_Sports 2 FHD
+http://egysatv.com:2095/abeersaad/59211485/171948
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 3 HD" tvg-logo="http://tv.asc.vg/eleven.sports.3.pt.png" group-title="International ⚽ Sports",Eleven_Sports 3 HD
+http://egysatv.com:2095/abeersaad/59211485/171947
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 3 FHD" tvg-logo="http://tv.asc.vg/eleven.sports.3.pt.png" group-title="International ⚽ Sports",Eleven_Sports 3 FHD
+http://egysatv.com:2095/abeersaad/59211485/171945
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 4 HD" tvg-logo="http://tv.asc.vg/eleven.sports.4.pt.png" group-title="International ⚽ Sports",Eleven_Sports 4 HD
+http://egysatv.com:2095/abeersaad/59211485/171944
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 4 FHD" tvg-logo="http://tv.asc.vg/eleven.sports.4.pt.png" group-title="International ⚽ Sports",Eleven_Sports 4 FHD
+http://egysatv.com:2095/abeersaad/59211485/171942
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 5 HD" tvg-logo="http://tv.asc.vg/eleven.sports.5.pt.png" group-title="International ⚽ Sports",Eleven_Sports 5 HD
+http://egysatv.com:2095/abeersaad/59211485/171941
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 5 FHD" tvg-logo="http://tv.asc.vg/eleven.sports.5.pt.png" group-title="International ⚽ Sports",Eleven_Sports 5 FHD
+http://egysatv.com:2095/abeersaad/59211485/171939
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 6 HD" tvg-logo="http://tv.asc.vg/eleven.sports.6.pt.png" group-title="International ⚽ Sports",Eleven_Sports 6 HD
+http://egysatv.com:2095/abeersaad/59211485/171938
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Eleven_Sports 6 FHD" tvg-logo="http://tv.asc.vg/eleven.sports.6.pt.png" group-title="International ⚽ Sports",Eleven_Sports 6 FHD
+http://egysatv.com:2095/abeersaad/59211485/171936
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="SPORT TV 1 HD" tvg-logo="http://tv.asc.vg/sport.tv.1.pt.png" group-title="International ⚽ Sports",SPORT TV 1 HD
+http://egysatv.com:2095/abeersaad/59211485/171952
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="SPORT TV 2 HD" tvg-logo="http://tv.asc.vg/sport.tv.2.pt.png" group-title="International ⚽ Sports",SPORT TV 2 HD
+http://egysatv.com:2095/abeersaad/59211485/171949
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="SPORT TV 3 HD" tvg-logo="http://tv.asc.vg/sport.tv.3.pt.png" group-title="International ⚽ Sports",SPORT TV 3 HD
+http://egysatv.com:2095/abeersaad/59211485/171946
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="SPORT TV 4 HD" tvg-logo="http://tv.asc.vg/sport.tv.4.pt.png" group-title="International ⚽ Sports",SPORT TV 4 HD
+http://egysatv.com:2095/abeersaad/59211485/171943
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sport TV 5 HD" tvg-logo="http://tv.asc.vg/sport.tv.5.pt.png" group-title="International ⚽ Sports",Sport TV 5 HD
+http://egysatv.com:2095/abeersaad/59211485/171940
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Sport TV 6 HD" tvg-logo="http://tv.asc.vg/sport.tv.6.pt.png" group-title="International ⚽ Sports",Sport TV 6 HD
+http://egysatv.com:2095/abeersaad/59211485/171937
